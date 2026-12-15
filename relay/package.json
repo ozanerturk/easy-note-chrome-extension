@@ -17,7 +17,7 @@
     "express-rate-limit": "^8.7.0",
     "jose": "^6.2.12",
     "pino": "^10.4.0",
-    "ws": "^8.22.0",
+    "ws": "^8.23.0",
     "zod": "^4.6.5"
   },
   "devDependencies": {
